@@ -1,0 +1,20 @@
+{
+  "name": "threads-skills-ja",
+  "description": "日本人・日本の事業向けThreads運用スキル8本：投稿の下書き、フック分解、AIっぽさ除去と投稿前監査、返信・引用の下書き、プロフィール改善、既存コンテンツの作り替え、ジャンル分析、1週間の投稿計画。すべての下書きは承認後にのみ投稿。",
+  "version": "1.0.0",
+  "author": {
+    "name": "threads-skills-ja contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "threads",
+    "meta-threads",
+    "marketing",
+    "social-media",
+    "content",
+    "claude-skills",
+    "codex-skills",
+    "japanese",
+    "japan"
+  ]
+}

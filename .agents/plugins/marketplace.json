@@ -1,0 +1,20 @@
+{
+  "name": "threads-skills-ja",
+  "interface": {
+    "displayName": "Threads Skills 日本語版"
+  },
+  "plugins": [
+    {
+      "name": "threads-skills-ja",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
